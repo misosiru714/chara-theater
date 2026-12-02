@@ -1,6 +1,6 @@
 window.I18N_LOCALES = window.I18N_LOCALES || {};
 window.I18N_LOCALES.en = {
-  "app.title": "Chara Theater (Prototype)",
+  "app.title": "Chara Theater",
   "meta.description": "A browser app for viewing characters with character art, outfits, voices, and profiles.",
   "meta.site_name": "Chara Theater",
   "meta.og_locale": "en_US",

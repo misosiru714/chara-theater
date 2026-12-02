@@ -1,6 +1,6 @@
 window.I18N_LOCALES = window.I18N_LOCALES || {};
 window.I18N_LOCALES.ko = {
-  "app.title": "캐릭터 시어터(가칭)",
+  "app.title": "캐릭터 시어터",
   "meta.description": "캐릭터 일러스트, 코디, 보이스, 프로필을 한곳에서 볼 수 있는 브라우저 앱입니다.",
   "meta.site_name": "캐릭터 시어터",
   "meta.og_locale": "ko_KR",

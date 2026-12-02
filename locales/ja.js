@@ -1,6 +1,6 @@
 window.I18N_LOCALES = window.I18N_LOCALES || {};
 window.I18N_LOCALES.ja = {
-  "app.title": "きゃらしあたー（仮）",
+  "app.title": "きゃらしあたー",
   "meta.description": "キャラクターを登録し、立ち絵・コーデ・ボイス・プロフィールをまとめて見るブラウザアプリです。",
   "meta.site_name": "きゃらしあたー",
   "meta.og_locale": "ja_JP",
