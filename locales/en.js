@@ -122,6 +122,9 @@ window.I18N_LOCALES.en = {
   "profile.template_title": "Basic information",
   "profile.template_body": "【Codename】\n【Gender】\n【Combat Experience】\n【Place of Origin】\n【Birthday】\n【Race】\n【Height】\n",
   "skill.default_desc": "The skill's effect description goes here.\nYou can color-code [[numbers]], ((notes)), and __terms__.",
+  "sort.short.reg": "Added",
+  "sort.short.name": "Name",
+  "sort.short.custom": "Free",
   "__text": {
     "ZIPの読み込み": "Import ZIP",
     "詳細": "Details",

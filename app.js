@@ -324,7 +324,12 @@ function enableDrag(gg,items){const tiles=[...gg.querySelectorAll(".tile:not(.ad
    document.addEventListener("pointermove",mv);document.addEventListener("pointerup",up);document.addEventListener("pointercancel",cancel);
    if(touch)timer=setTimeout(begin,380)})})}
 function toast(m){let t=$("#toast");if(!t){t=h("div",{id:"toast"});document.body.append(t)}t.textContent=m;t.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("on"),2600)}
-function fitHdr(){const hd=$("header");if(hd)document.documentElement.style.setProperty("--hdrH",hd.offsetHeight+"px")}
+/* ヘッダーのボタンが2段に折り返したときは、ボタン名を短くして1段に収める(言語によって文字の長さが違うため) */
+function hdrWrapped(hd){const ks=[...hd.children].filter(e=>e.offsetParent!==null&&!e.classList.contains("grow"));if(ks.length<2)return false;
+ const cy=e=>{const r=e.getBoundingClientRect();return r.top+r.height/2},y0=cy(ks[0]);return ks.some(e=>Math.abs(cy(e)-y0)>6)}
+function fitHdr(){const hd=$("header");if(!hd)return;
+ hd.classList.remove("hdr-short");if(hdrWrapped(hd))hd.classList.add("hdr-short");
+ document.documentElement.style.setProperty("--hdrH",hd.offsetHeight+"px")}
 function renderGallery(){const g=$("#gallery");g.classList.toggle("show",showList);$("#stage").style.display=$("#side").style.display=(showList||showOutfit||msOn()||statOn())?"none":"";if(!showList)return;
  const roles=[...new Set(S.chars.map(c=>c.role).filter(Boolean))];if(listRole!=="ALL"&&!roles.includes(listRole))listRole="ALL";
  const items=S.chars.map((c,i)=>({c,i})).filter(x=>listRole==="ALL"||x.c.role===listRole);
@@ -335,7 +340,7 @@ function renderGallery(){const g=$("#gallery");g.classList.toggle("show",showLis
   h("div",{class:"art"},c.img?iconImg(c):I18N.t("placeholder.no_art")),c.role&&h("span",{class:"cls","data-no-i18n":""},c.role),
   SHOW_ROLE_ICON&&roleSrc(c.role)&&h("div",{class:"rk"},h("img",{src:roleSrc(c.role),alt:c.role})),h("div",{class:"band"},h("span",{class:"nm","data-no-i18n":""},...(c.name?rb(c.name):[I18N.t("placeholder.no_name")]))));
  const add=h("button",{class:"tile add",title:"キャラを追加",onclick:()=>{track("character_add");S.chars.push(newChar());S.cur=S.chars.length-1;showList=false;tab=null;mode="edit";etab="basic";render();dirty()}},h("span",{class:"plus"},"＋"));
-  const sortBtns=[["reg","登録順","登録"],["name","名前順","名前"],["custom","カスタム","自由"]].map(([k,l,sh])=>{const b=h("button",{class:listSort===k?"on":"",onclick:()=>{if(k==="custom"&&!(S.order&&S.order.length))S.order=S.chars.map(c=>c.id);const was=listSort;listSort=k;S.listSort=k;dirty();render();if(k==="custom"&&was!=="custom")toast(listRole==="ALL"?"カードをドラッグ(スマホは長押し)で並べ替えられます":"並べ替えは、右の「ALL」を選んでからできます")}},l);b.setAttribute("data-s",sh);return b});
+  const sortBtns=[["reg","登録順","sort.short.reg"],["name","名前順","sort.short.name"],["custom","カスタム","sort.short.custom"]].map(([k,l,sh])=>{const b=h("button",{class:listSort===k?"on":"",onclick:()=>{if(k==="custom"&&!(S.order&&S.order.length))S.order=S.chars.map(c=>c.id);const was=listSort;listSort=k;S.listSort=k;dirty();render();if(k==="custom"&&was!=="custom")toast(listRole==="ALL"?"カードをドラッグ(スマホは長押し)で並べ替えられます":"並べ替えは、右の「ALL」を選んでからできます")}},l);b.setAttribute("data-s",I18N.t(sh));return b});
  $("#islSort").replaceChildren(...sortBtns);
  g.replaceChildren(h("div",{class:"gmain"},
   h("div",{class:"ggrid"+(canDrag?" custom":"")},...items.map(tile),add)),
@@ -844,4 +849,5 @@ if(languageSelect){
 window.addEventListener("i18n:changed",()=>{
  render();
  $("#status").textContent=I18N.t("status.saved");
+ fitHdr();
 });

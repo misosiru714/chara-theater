@@ -122,6 +122,9 @@ window.I18N_LOCALES.ko = {
   "profile.template_title": "기본 정보",
   "profile.template_body": "【코드네임】\n【성별】\n【전투 경험】\n【출신지】\n【생일】\n【종족】\n【신장】\n",
   "skill.default_desc": "여기에 스킬 효과 설명이 들어갑니다.\n[[수치]]나 ((보충)), __용어__를 색으로 구분할 수 있습니다.",
+  "sort.short.reg": "등록",
+  "sort.short.name": "이름",
+  "sort.short.custom": "자유",
   "__text": {
     "ZIPの読み込み": "ZIP 불러오기",
     "詳細": "상세",
