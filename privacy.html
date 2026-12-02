@@ -76,10 +76,15 @@
       footer { padding-bottom: 0; }
       a { color: inherit; }
     }
+  
+    .lang { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 22px; font-size: .88rem; }
+    .lang a { color: var(--muted); }
+    .lang .cur { color: var(--ink); font-weight: 700; }
   </style>
 </head>
 <body>
   <main class="page">
+<nav class="lang" aria-label="Language"><span class="cur" lang="ja" aria-current="page">日本語</span><a href="privacy.en.html" lang="en" hreflang="en">English</a><a href="privacy.ko.html" lang="ko" hreflang="ko">한국어</a></nav>
     <header class="hero">
       <div class="eyebrow">Privacy Policy</div>
       <h1>プライバシーポリシー</h1>
@@ -113,7 +118,10 @@
           ただし、ブラウザのデータ削除や端末の故障、ブラウザの設定変更などにより、
           保存したデータが失われる場合があります。大切なデータは、ZIP形式で定期的にバックアップしてください。
         </p>
-      <p>
+        <p>
+          言語設定（日本語・English・한국어）は、ブラウザのlocalStorageに保存されます。
+        </p>
+        <p>
           なお、本ツールの配信に利用しているホスティングサービス側で、アクセスログ等が記録される場合があります。
         </p>
       </section>
@@ -230,7 +238,7 @@
         </div>
       </section>
 
-      <p class="note" style="text-align:right; margin-top:24px;">制定日：2026年11月13日<br>最終更新日：2026年11月14日</p>
+      <p class="note" style="text-align:right; margin-top:24px;">制定日：2026年11月13日<br>最終更新日：2026年12月2日</p>
     </article>
 
     <footer>© きゃらしあたー</footer>

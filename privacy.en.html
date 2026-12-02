@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <meta name="description" content="Privacy Policy of Chara Theater (きゃらしあたー)">
+  <title>Privacy Policy | Chara Theater</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f6fa;
+      --paper: #fff;
+      --ink: #25283a;
+      --muted: #697086;
+      --accent: #6558c9;
+      --accent-soft: #f0efff;
+      --line: #e8e9f0;
+      --shadow: 0 18px 55px rgba(37, 40, 58, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 10% 0%, rgba(101,88,201,.09), transparent 32rem),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+        "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.85;
+      letter-spacing: .015em;
+    }
+    .page { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0 48px; }
+    .hero { margin: 0 0 28px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--accent); font-size: .78rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: currentColor; }
+    h1 { margin: 12px 0 8px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.25; letter-spacing: .025em; }
+    .lead { margin: 0; color: var(--muted); }
+    .document {
+      background: var(--paper); border: 1px solid rgba(232,233,240,.9);
+      border-radius: 22px; box-shadow: var(--shadow); padding: clamp(24px, 6vw, 56px);
+    }
+    .intro { margin: 0 0 34px; padding: 18px 20px; background: var(--accent-soft); border-radius: 14px; }
+    section { padding: 26px 0; border-top: 1px solid var(--line); }
+    section:first-of-type { border-top: 0; padding-top: 0; }
+    h2 { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px; font-size: 1.2rem; line-height: 1.5; }
+    h2 .num { color: var(--accent); font-size: .82rem; font-weight: 800; letter-spacing: .08em; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 14px; padding-left: 1.35em; }
+    li { padding-left: .2em; margin: 5px 0; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    .note { color: var(--muted); font-size: .92rem; }
+    .contact {
+      margin-top: 10px; padding: 20px 22px; border: 1px solid var(--line);
+      border-radius: 14px; background: #fcfcff;
+    }
+    .contact strong { display: block; margin-bottom: 4px; }
+    footer { padding: 24px 8px 0; text-align: center; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 600px) {
+      .page { width: min(100% - 22px, 900px); padding-top: 38px; }
+      .document { border-radius: 16px; }
+      section { padding: 22px 0; }
+      h2 { font-size: 1.1rem; }
+    }
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 0; }
+      .document { border: 0; box-shadow: none; padding: 0; }
+      footer { padding-bottom: 0; }
+      a { color: inherit; }
+    }
+  
+    .lang { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 22px; font-size: .88rem; }
+    .lang a { color: var(--muted); }
+    .lang .cur { color: var(--ink); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="page">
+<nav class="lang" aria-label="Language"><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><span class="cur" lang="en" aria-current="page">English</span><a href="privacy.ko.html" lang="ko" hreflang="ko">한국어</a></nav>
+    <header class="hero">
+      <div class="eyebrow">Privacy Policy</div>
+      <h1>Privacy Policy</h1>
+      <p class="lead">How Chara Theater handles information</p>
+    </header>
+
+    <article class="document">
+      <p class="note">This is a convenience translation of the Japanese original. If there is any discrepancy, the Japanese version prevails.</p>
+      <p class="intro">
+        Misono Hajime (美園ハジメ) (the “Operator”) provides Chara Theater (きゃらしあたー) (the “Tool”) and strives to handle users’ information appropriately. This Policy explains how the Tool obtains, uses, and stores information.
+      </p>
+
+      <section>
+        <h2><span class="num">01</span>Information We Handle</h2>
+        <p>To provide and improve its features, the Tool may handle the following information.</p>
+        <ul>
+          <li>Information about access to and use of the Tool (collected by Google Analytics)</li>
+          <li>If you use Google Drive integration: the display name and email address of your Google account (used only to show your sign-in status; the Operator does not receive or store them)</li>
+          <li>Data you enter or register in the Tool, such as character information, images, and audio</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">02</span>Storage of Information</h2>
+        <p>Data you create and edit in the Tool is, in principle, stored in your browser (IndexedDB). The Tool has no data-storage server managed by the Operator, and data you enter is not automatically sent to the Operator through normal use.</p>
+        <p>However, saved data may be lost if you clear browser data, if your device fails, or if browser settings change. Please back up important data regularly as ZIP files.</p>
+        <p>Your language setting (Japanese, English, or Korean) is stored in your browser’s localStorage.</p>
+        <p>In addition, the hosting service used to deliver the Tool may record access logs.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">03</span>Importing and Exporting Data</h2>
+        <p>The Tool lets you export your data as ZIP files and import data from ZIP files. A ZIP file may contain, in addition to character information, media data such as registered images, audio, and outfits, as well as settings, BGM, and occupation icons.</p>
+        <p>Please manage exported ZIP files yourself. If you hand them to a third party, check beforehand what they contain.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">04</span>Google Drive Integration</h2>
+        <p>You may optionally use Google Drive integration. It uses Google’s authentication feature, creates a dedicated folder, and saves backup ZIP files there.</p>
+        <p>With Google Drive integration, the Tool obtains the display name and email address of your Google account and accesses Google Drive only to the extent necessary to handle files created by the Tool (OAuth scope: <code>drive.file</code>). Files saved, loaded, or deleted through the integration are managed in your own Google Drive.</p>
+        <p>Your Google account’s display name and email address are used only to display your sign-in status on screen; the Operator does not receive or store them. The access token is kept only in your browser’s memory and is not saved (it disappears when you close the page).</p>
+        <p>For the Drive integration, the Tool stores the dedicated folder’s ID and the saved file’s ID, file name, and last-modified time in your browser (IndexedDB). These are not included in ZIP files and are not provided to third parties.</p>
+        <p>The Tool’s use of, and transfer to others of, information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+        <p class="note">For how Google services handle information, please also see the <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">05</span>Access Analytics</h2>
+        <p>The Tool uses Google Analytics to understand how it is used. We collect information such as the number of visits and usage patterns and use it to improve the Tool.</p>
+        <p>Google Analytics uses cookies and similar technologies to collect usage information. The data collected does not identify individuals. You can disable cookies in your browser settings, and you can opt out of collection with the <a href="https://tools.google.com/dlpage/gaoptout?hl=en" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</p>
+        <p class="note">For how Google Analytics collects and processes data, please also see <a href="https://policies.google.com/technologies/partner-sites?hl=en" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">06</span>Provision to Third Parties</h2>
+        <p>Except where required by law, the Operator does not provide users’ information to third parties without the user’s consent. However, necessary information may be sent to the relevant Google services through the use of Google Drive integration and Google Analytics.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">07</span>Deleting Information</h2>
+        <ul>
+          <li><strong>Data in your browser:</strong> You can erase it by deleting the site data/storage in your browser. Please back up any data you need beforehand.</li>
+          <li><strong>Data in Google Drive:</strong> Delete the relevant files in Google Drive. Deleting a file from within the Tool also moves it to the trash.</li>
+          <li><strong>Permission on your Google account:</strong> Logging out of the Tool only discards the token in your browser; it does not revoke the permission. To revoke it completely, remove the Tool’s connection in your Google account settings (third-party access).</li>
+          <li><strong>Downloaded ZIP files:</strong> Please manage and delete them yourself on your device or wherever you saved them.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">08</span>Disclaimer</h2>
+        <p>The Operator is not liable for loss or corruption of data or any other damage arising from use of the Tool, except where the Operator is intentionally or grossly negligent.</p>
+        <p>The Tool’s features and content may be changed or suspended without notice. Please make your own backups to preserve your data.</p>
+        <p>However, this Policy does not exclude liability that cannot be limited or excluded under applicable law. For details on the disclaimer, please also see the <a href="terms.en.html">Terms of Service</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">09</span>Changes to This Policy</h2>
+        <p>This Policy may be changed as necessary. The revised Privacy Policy takes effect when it is posted on this page.</p>
+        <p>If we change how we handle your Google account information or data in Google Drive, we will notify you in the Tool before the change.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span>Contact</h2>
+        <p>For inquiries about this Policy or the Tool, please send a DM to the X account below.</p>
+        <div class="contact">
+          <strong>Operator: 美園ハジメ (Misono Hajime)</strong>
+          X：<a href="https://x.com/misono_siru" target="_blank" rel="noopener noreferrer">@misono_siru</a>
+        </div>
+      </section>
+
+      <p class="note" style="text-align:right; margin-top:24px;">Enacted: November 13, 2026<br>Last updated: December 2, 2026</p>
+    </article>
+
+    <footer>© Chara Theater (きゃらしあたー)</footer>
+  </main>
+</body>
+</html>

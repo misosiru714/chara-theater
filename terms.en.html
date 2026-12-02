@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <meta name="description" content="Terms of Service of Chara Theater (きゃらしあたー)">
+  <title>Terms of Service | Chara Theater</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f6fa;
+      --paper: #fff;
+      --ink: #25283a;
+      --muted: #697086;
+      --accent: #6558c9;
+      --accent-soft: #f0efff;
+      --line: #e8e9f0;
+      --shadow: 0 18px 55px rgba(37, 40, 58, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 10% 0%, rgba(101,88,201,.09), transparent 32rem),
+        var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN",
+        "Yu Gothic", Meiryo, sans-serif;
+      line-height: 1.85;
+      letter-spacing: .015em;
+    }
+    .page { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 64px 0 48px; }
+    .hero { margin: 0 0 28px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--accent); font-size: .78rem; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 22px; height: 2px; background: currentColor; }
+    h1 { margin: 12px 0 8px; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.25; letter-spacing: .025em; }
+    .lead { margin: 0; color: var(--muted); }
+    .document {
+      background: var(--paper); border: 1px solid rgba(232,233,240,.9);
+      border-radius: 22px; box-shadow: var(--shadow); padding: clamp(24px, 6vw, 56px);
+    }
+    .intro { margin: 0 0 34px; padding: 18px 20px; background: var(--accent-soft); border-radius: 14px; }
+    section { padding: 26px 0; border-top: 1px solid var(--line); }
+    section:first-of-type { border-top: 0; padding-top: 0; }
+    h2 { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px; font-size: 1.2rem; line-height: 1.5; }
+    h2 .num { color: var(--accent); font-size: .82rem; font-weight: 800; letter-spacing: .08em; }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 14px; padding-left: 1.35em; }
+    li { padding-left: .2em; margin: 5px 0; }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    .note { color: var(--muted); font-size: .92rem; }
+    .contact {
+      margin-top: 10px; padding: 20px 22px; border: 1px solid var(--line);
+      border-radius: 14px; background: #fcfcff;
+    }
+    .contact strong { display: block; margin-bottom: 4px; }
+    footer { padding: 24px 8px 0; text-align: center; color: var(--muted); font-size: .82rem; }
+    @media (max-width: 600px) {
+      .page { width: min(100% - 22px, 900px); padding-top: 38px; }
+      .document { border-radius: 16px; }
+      section { padding: 22px 0; }
+      h2 { font-size: 1.1rem; }
+    }
+    @media print {
+      body { background: #fff; }
+      .page { width: 100%; padding: 0; }
+      .document { border: 0; box-shadow: none; padding: 0; }
+      footer { padding-bottom: 0; }
+      a { color: inherit; }
+    }
+  
+    .lang { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 22px; font-size: .88rem; }
+    .lang a { color: var(--muted); }
+    .lang .cur { color: var(--ink); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <main class="page">
+<nav class="lang" aria-label="Language"><a href="terms.html" lang="ja" hreflang="ja">日本語</a><span class="cur" lang="en" aria-current="page">English</span><a href="terms.ko.html" lang="ko" hreflang="ko">한국어</a></nav>
+    <header class="hero">
+      <div class="eyebrow">Terms of Use</div>
+      <h1>Terms of Service</h1>
+      <p class="lead">Rules for using Chara Theater</p>
+    </header>
+
+    <article class="document">
+      <p class="note">This is a convenience translation of the Japanese original. If there is any discrepancy, the Japanese version prevails.</p>
+      <p class="intro">
+        These Terms of Service (the “Terms”) set out the conditions for using Chara Theater (きゃらしあたー) (the “Tool”), provided by Misono Hajime (美園ハジメ) (the “Operator”). Please use the Tool only after agreeing to these Terms.
+      </p>
+
+      <section>
+        <h2><span class="num">01</span>Scope</h2>
+        <p>These Terms apply to all relationships between the Operator and users concerning use of the Tool. Any notices or precautions provided separately in or in connection with the Tool also form part of these Terms.</p>
+        <p>By using the Tool, you are deemed to have agreed to these Terms. If you do not agree, please do not use the Tool.</p>
+        <p>The handling of user information is set out in the <a href="privacy.en.html">Privacy Policy</a>.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">02</span>About the Tool</h2>
+        <p>The Tool is for creating, editing, and managing character information and related data, importing and exporting it as ZIP files, and backing it up to Google Drive.</p>
+        <p>The Tool is built around storing data in the user’s browser. It is not a service in which the Operator holds or stores user data.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">03</span>Environment and Data Management</h2>
+        <p>Users are responsible for preparing and managing the devices, browsers, and network environment they use with the Tool.</p>
+        <ul>
+          <li>Data stored in the browser may be lost if browser data is deleted, a device fails, or settings are changed.</li>
+          <li>Users shall back up data as ZIP files as needed and store exported files at their own responsibility.</li>
+          <li>When using Google Drive integration, users shall also comply with the terms of their Google account and Google Drive.</li>
+          <li>Please check the safety and contents of any file you import before using it.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">04</span>Prohibited Acts</h2>
+        <p>Users must not engage in any of the following when using the Tool.</p>
+        <ul>
+          <li>Acts that violate laws or public order and morals</li>
+          <li>Criminal acts or acts related to crime</li>
+          <li>Acts that infringe the rights or interests of the Tool, the Operator, other users, or third parties</li>
+          <li>Acts that interfere with, or may interfere with, the operation of the Tool or related services</li>
+          <li>Unauthorized access to the Tool, placing excessive load on it, or exploiting vulnerabilities</li>
+          <li>Handling, through the Tool, data that infringes third-party rights or violates laws</li>
+          <li>Analyzing, modifying, or using the Tool’s source code or mechanisms for improper purposes</li>
+          <li>Any other act the Operator deems inappropriate</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">05</span>Rights to Data and Content</h2>
+        <p>Rights in character information, text, images, audio, and other data that users enter or register in the Tool (“User Content”) belong to the user or to a third party with legitimate rights. These Terms do not transfer any rights in User Content to the Operator.</p>
+        <p>Users are responsible for confirming that they hold the necessary rights and permissions for User Content and that it does not infringe third-party rights.</p>
+        <p>The Operator will not use User Content beyond what is necessary to provide the Tool. Saving to Google Drive and similar actions are performed based on the user’s own operations and settings.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">06</span>Intellectual Property</h2>
+        <p>Rights in the programs, design, text, logos, and other content that make up the Tool belong to the Operator or to third parties with legitimate rights. Except as permitted by law, you may not copy, reproduce, modify, or redistribute them without permission.</p>
+        <p>Users shall use User Content only within the scope in which they hold the rights or have obtained permission from the rights holder.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">07</span>Changes and Suspension of the Service</h2>
+        <p>The Operator may, when it deems necessary, change the content or features of the Tool, or temporarily suspend or end its provision, without prior notice to users.</p>
+        <p>The Tool may become partly or wholly unavailable due to maintenance, failures, network conditions, changes to external services, or other circumstances.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">08</span>Disclaimer</h2>
+        <p>The Operator does not warrant, expressly or impliedly, that the Tool is fit for a user’s particular purpose, has the functionality, accuracy, or usefulness the user expects, or will be available continuously.</p>
+        <p>The Operator is not liable for damages that arise to users from or in connection with use of, or inability to use, the Tool; loss or corruption of data related to the Tool; or failures of or changes to external services, except where the Operator is intentionally or grossly negligent.</p>
+        <p>However, these Terms do not exclude liability that cannot be limited or excluded under applicable law.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">09</span>Changes to the Terms</h2>
+        <p>The Operator may change these Terms as necessary. The revised Terms apply from the time they are posted on this page. If you use the Tool after a change, you are deemed to have agreed to the revised Terms.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">10</span>Governing Law and Contact</h2>
+        <p>These Terms are governed by the laws of Japan.</p>
+        <p>For inquiries about these Terms or the Tool, please send a DM to the X account below.</p>
+        <div class="contact">
+          <strong>Operator: 美園ハジメ (Misono Hajime)</strong>
+          X：<a href="https://x.com/misono_siru" target="_blank" rel="noopener noreferrer">@misono_siru</a>
+        </div>
+      </section>
+
+      <p class="note" style="text-align:right; margin-top:24px;">Enacted: November 13, 2026<br>Last updated: November 14, 2026</p>
+    </article>
+
+    <footer>© Chara Theater (きゃらしあたー)</footer>
+  </main>
+</body>
+</html>
