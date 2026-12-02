@@ -4,7 +4,8 @@ const GDRIVE_CLIENT_ID="953584223487-0nmlbp8vsrujjm5l3gi0b8go8fvbuaa1.apps.googl
 const GDRIVE_FOLDER="きゃらしあたー";                                // ← マイドライブに自動作成する専用フォルダ名
 const LITE_MAX=2560;  // 画像を軽くするとき、長辺がこれ(px)を超えていたら縮小する
 const LITE_Q=.88;     // WebPの画質(0〜1)。上げるほど綺麗で重くなる
-const GDRIVE_SCHEMA=1;                                               // ← 保存データのバージョン(schemaVersion)
+const GDRIVE_SCHEMA=1;
+const APP_VERSION="20261202-1139";                                               // ← 設定画面の下に表示。tools/bump-version.js が書き換える                                               // ← 保存データのバージョン(schemaVersion)
 const $=s=>document.querySelector(s);
 const h=(t,a={},...c)=>{const e=document.createElement(t);for(const k in a){if(k.startsWith("on"))e.addEventListener(k.slice(2),a[k]);else if(k==="class")e.className=a[k];else if(k.startsWith("data-"))e.setAttribute(k,a[k]);else e[k]=a[k]}e.append(...c.flat().filter(x=>x!=null&&x!==false));return e};
 const uid=()=>Math.random().toString(36).slice(2,10);
@@ -806,7 +807,7 @@ function buildSettings(){let ov=$("#ov");if(!ov){ov=h("div",{id:"ov"});ov.addEve
    h("div",{class:"card"},h("h3",{},"画像"),chk("画像を入れるとき、軽いWebPに変換する","liteImg"),
     h("p",{class:"hint"},I18N.t("settings.image_compression",{size:LITE_MAX}))),
   SHOW_ROLE_ICON&&h("div",{class:"card"},h("h3",{},"職業アイコン"),h("p",{class:"hint"},"キャラの「クラス表示」と同じ名前に、アイコン画像を設定できます。一覧のカードの左下に表示されます。"),...rolesAll.map(roleRow),addRole),
-  h("p",{class:"hint"},I18N.t("settings.bgm_playback_note")),privLink());
+  h("p",{class:"hint"},I18N.t("settings.bgm_playback_note")),privLink(),h("p",{class:"hint",style:"opacity:.6"},"Version "+APP_VERSION));
  dropable(box,"audio/",setBgm);ov.replaceChildren(box);I18N.apply();attachBar(box,ov)}
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSettings()});
 $("#bSet").onclick=()=>{if($("#ov"))closeSettings();else{track("settings_open");buildSettings()}};
@@ -836,6 +837,9 @@ $("#bDrive").onclick=()=>{if($("#ov")&&$("#ov").dataset.k==="drive")closeSetting
 $("#bDriveSave").onclick=quickSave;
 $("#fZip").onchange=e=>{if(e.target.files[0])importZip(e.target.files[0]);e.target.value=""};
 $("#status").textContent=I18N.t("status.loading");
+/* 状態表示: スマホでは、表示が変わって2.5秒後に消す(エラーだけは出したままにする) */
+{const st=$("#status");let ft=0;new MutationObserver(()=>{st.classList.remove("fade");clearTimeout(ft);
+ if([I18N.t("status.save_failed"),I18N.t("status.drive_error")].includes(st.textContent))return;ft=setTimeout(()=>st.classList.add("fade"),2500)}).observe(st,{childList:true,characterData:true,subtree:true})}
 (async()=>{try{const d=await kv("get","main");if(d&&d.chars&&d.chars.length)S=d}catch(e){}
  if(!S.chars.length)S.chars.push(newChar());S.chars.forEach(fixChar);fixSet();loadBgm();applyVol();listSort=S.listSort||"reg";if(S.cur>=S.chars.length)S.cur=0;
  mode=S.chars.some(c=>c.img||c.voices.some(v=>v.audio||v.text))?"view":"edit";
